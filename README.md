@@ -20,8 +20,30 @@ TrustMart is a MERN stack e-commerce platform with Customer, Vendor, and Admin r
 
 ## Installation
 
-### Frontend
+## Frontend
 
-```bash
 npm install
 npm run dev
+
+##Backend
+cd backend
+npm install
+npm run dev
+
+##Environment Variables
+
+Create a .env file in the backend folder:
+
+PORT=5000
+MONGO_URI=your_mongodb_uri
+
+
+##Project Structure
+backend/
+src/
+package.json
+
+
+##Author
+
+Developed using MERN Stack.
